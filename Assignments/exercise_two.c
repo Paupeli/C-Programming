@@ -3,22 +3,22 @@
 int main() {
     float income [12];
     float tax[12];
-    float rateLow, rateHigh;
+    float taxLow, taxHigh;
     float limit;
     float totalIncome = 0.0;
     int i;
 
     printf("Enter your tax rate: ");
-    scanf("%f", &rateLow);
+    scanf("%f", &taxLow);
 
     printf("Enter your income limit: ");
     scanf("%f", &limit);
 
     printf("Enter your tax rate for the income over the limit: ");
-    scanf("%f", &rateHigh);
+    scanf("%f", &taxHigh);
 
-    rateLow /= 100.0;
-    rateHigh /= 100.0;
+    taxLow /= 100.0;
+    taxHigh /= 100.0;
 
     for (i = 0; i < 12; i++) {
         printf("Enter your income for month %d: ", i + 1);
@@ -30,16 +30,16 @@ int main() {
         float monthlyTax;
 
         if (totalIncome >= limit) {
-            monthlyTax = monthlyIncome * rateHigh;
+            monthlyTax = monthlyIncome * taxHigh;
         }
         else if (totalIncome + monthlyIncome <= limit) {
-            monthlyTax = monthlyIncome * rateLow;
+            monthlyTax = monthlyIncome * taxLow;
         }
         else {
             float underLimit = limit - totalIncome;
             float overLimit = monthlyIncome - underLimit;
 
-            monthlyTax = underLimit * rateLow + overLimit * rateHigh;
+            monthlyTax = underLimit * taxLow + overLimit * taxHigh;
         }
 
         tax[i] = monthlyTax;
