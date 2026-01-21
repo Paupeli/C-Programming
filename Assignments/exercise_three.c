@@ -1,10 +1,10 @@
 #include <stdio.h>
 
 int main() {
+    int i;
     int totalStudents;
     int studentNumber;
     int grade;
-    int i;
 
     printf("How many students: ");
     scanf("%d", &totalStudents);
