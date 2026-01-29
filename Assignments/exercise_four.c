@@ -17,9 +17,9 @@ int main()
 
     if (count > 0) {
         double average = (double)sum / count;
-        printf("You entered %d positive integers. The average is: %.3f\n", count, average);
+        printf("You entered %d positive integer(s). The average is: %.3f\n", count, average);
     } else {
-        printf("You didn't enter any positive integers. The average is: 0.000\n");
+        printf("You didn't enter any positive integers.\n");
     }
     return 0;
 }
@@ -29,7 +29,7 @@ int read_integer()
     int value;
 
     while (scanf("%d", &value) != 1) {
-        printf("invalid input\n");
+        printf("Invalid input. Enter a positive integer or a negative number to stop.\n");
         while (getchar() != '\n');
     }
     return value;
