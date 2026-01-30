@@ -53,13 +53,13 @@ int get_choice()
 void roll_d6()
 {
     int value = 1 + rand()/((RAND_MAX + 1u)/6);
-    printf("The rolled number is %d.\n", value);
+    printf("You rolled %d.\n", value);
 }
 
 void roll_d10()
 {
     int value = 1 + rand()/((RAND_MAX + 1u)/10);
-    printf("The roll number is %d.\n", value);
+    printf("You rolled %d.\n", value);
 }
 
 
